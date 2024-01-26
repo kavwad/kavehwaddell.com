@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kaveh Waddell</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kaveh is an investigative reporter and a JSK journalism fellow at Stanford University.">
+    <meta name="keywords" content="kaveh waddell, journalism, investigative reporter, Stanford, AI, generative AI">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        body {
+            background-color: #efefef;
+            padding: 3rem;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        body.dark-mode {
+            background-color: #4a4a4d;
+            color: rgb(215, 215, 216);
+        }
+
+        h1 {
+            font-size: 3em;
+            font-weight: 900;
+            letter-spacing: -1pt;
+        }
+
+        h2 {
+            line-height: 1.3em;
+        }
+
+        p {
+            line-height: 1.3em;
+        }
+
+        a {
+            color: #348f92;
+            text-decoration: none;
+        }
+
+        a.dark-mode {
+            color: #E57373;
+        }
+
+        section {
+            margin: 3rem 0;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .spacedGraf {
+            margin-bottom: 1em;
+        }
+
+        .highlight {
+            color: #348f92;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .highlight.dark-mode {
+            color: #E57373;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .grid-container>.grid-item:nth-child(3n+1) {
+            padding-left: 0;
+        }
+
+        .grid-container>.grid-item:nth-child(3n) {
+            padding-right: 0;
+        }
+
+        .grid-item {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        a.grid-link {
+            display: block;
+            color: inherit;
+            height: 100%;
+        }
+
+        .text-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 2rem;
+        }
+
+        @media screen and (max-width: 1000px) {
+            body {
+                padding: 3rem 2rem;
+            }
+
+            .grid-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .grid-container>.grid-item:nth-child(3n+1) {
+                padding-left: 10px;
+            }
+
+            .grid-container>.grid-item:nth-child(3n) {
+                padding-right: 10px;
+            }
+
+            .grid-container>.grid-item:nth-child(2n+1) {
+                padding-left: 0;
+            }
+
+            .grid-container>.grid-item:nth-child(2n) {
+                padding-right: 0;
+            }
+
+            .text-columns {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media screen and (max-width: 800px) {
+            body {
+                padding: 1rem 2rem;
+            }
+
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-container>.grid-item {
+                padding: 1rem 0;
+            }
+
+            .grid-container>.grid-item:nth-child(3n+1) {
+                padding-left: 0;
+            }
+
+            .grid-container>.grid-item:nth-child(3n) {
+                padding-right: 0;
+            }
+
+            .text-columns {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            body {
+                font-size: 1rem;
+            }
+        }
+
+        ul.no-bullets {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul.no-bullets li {
+            margin-bottom: .8em;
+        }
+
+        ul.no-bullets-no-spacing {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul.no-bullets-no-spacing li {
+            margin-bottom: .3em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Kaveh Waddell&ensp;<a href="#" id="modeToggle">☾</a>
+        </h1>
+
+        <section id="top">
+            <h2>I’m a fellow in the <a href=https://jsk.stanford.edu>John S. Knight journalism program</a> and the <a href=https://hai.stanford.edu>Institute for Human-Centered AI</a> at Stanford.</h2>
+            <p class="spacedGraf">I’m experimenting with <a href="https://jskfellows.stanford.edu/building-ai-tools-for-reporters-and-editors-b28d1fcab933">building generative AI tools</a> for reporters and editors.</p>
+            <p>In the past, I was an investigative journalist at <a href="https://lab.cr.org/">Consumer Reports’ Digital Lab</a>; a staff writer at <a href="https://www.axios.com/authors/KWaddell">Axios</a>, <a href="https://www.theatlantic.com/author/kaveh-waddell/">The Atlantic</a>, and <a href="https://www.nationaljournal.com/search/?a=kaveh%20waddell">National Journal</a>; and a freelancer in Beirut, Lebanon.</p>
+            <p><a href="#contact">Say hello!</a></p>
+        </section>
+
+        <section id="featured">
+            <h2>Here’s some of my reporting:</h2>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <a href="http://cr.org/amazonwarehouses" class="grid-link">
+                        <img src="amazon.jpg" alt="Photo of a large Amazon warehouse with residential houses in the foreground">
+                        <p>Amazon opens most of its warehouses in neighborhoods with a disproportionately high number of people of color and low-income residents, bringing safety hazards, quality of life issues like potholes, clogged roads and noise, and airborne pollutants. This data-driven project was co-published with The Guardian. <span class="highlight">Read the investigation.</span></p>
+                        <small><em>Photo: Alex Welsh</em></small>
+                    </a>
+                </div>
+                <div class="grid-item">
+                    <a href="https://www.consumerreports.org/algorithmic-bias/tenant-screening-reports-make-it-hard-to-bounce-back-from-tough-times/" class="grid-link">
+                        <img src="tenants.png" alt="Photo illustration in collage style with a keyhole, a photo of a person carrying boxes, and a tearout of an eviction notice">
+                        <p>Tenant screening reports can make it really hard to find a decent apartment if you have certain criminal records, or if you’ve had an eviction filed against you, even if you won your eviction case or it was withdrawn. Black and Latinx renters are disproportionately likely to have those poisonous records. <span class="highlight">Read the investigation.</span></p>
+                        <small><em>Photo illustration: Ricardo Santos</em></small>
+                    </a>
+                </div>
+                <div class="grid-item">
+                    <a href="https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879/" class="grid-link">
+                        <img src="captions.jpeg" alt="Illustration with many speaking mouths arrayed across a white background with red boxes">
+                        <p>Automated captions-like on YouTube or Zoom-often fall short, raising hurdles for users who are deaf or hard of hearing. And our in-depth testing found that they systematically perform worse for people whose first language isn’t English, even if they’re fluent. <span class="highlight">Read the investigation.</span></p>
+                        <small><em>Illustration: Klawe Rzeczy</em></small>
+                    </a>
+                </div>
+                <div class="grid-item">
+                    <a href="https://www.consumerreports.org/car-insurance/why-your-education-and-job-could-mean-youre-paying-too-much-for-car-insurance/" class="grid-link">
+                        <img src="insurance.png" alt="Illustration of two women placing coins in large hands near their cars. The woman with a mortarboard is paying one coin; the woman with a construction hat is paying three.">
+                        <p>Several major auto insurers charge more to drivers with less education or lower-paying jobs. Sometimes it’s hundreds of dollars more a year, our experiment found. Systemic racism and economic inequality mean these disparities stand to hit drivers of color hardest. <span class="highlight">Read the investigation.</span></p>
+                        <small><em>Illustration: Laura Liedo</em></small>
+                    </a>
+                </div>
+                <div class="grid-item">
+                    <a href="https://www.consumerreports.org/health/supplements/dangerous-illegal-supplements-promoted-on-facebook-a6605223059/" class="grid-link">
+                        <img src="supplements.jpeg" alt="Photo illustration of a Facebook post advertising supplements, surrounded by marketing slogans like 'Ace your exams!'">
+                        <p>Marketers regularly use Facebook to promote dangerous or illegal supplements. In some cases, we found, theyially harmful ads directly at vulnerable populations, such as people searching for information about diabetes, or at young students interested in the STEM field. <span class="highlight">Read the investigation.</span></p>
+                        <small><em>Photo illustration: Israel G. Vargas</em></small>
+                    </a>
+                </div>
+                <div class="grid-item">
+                    <a href="https://www.consumerreports.org/medical-tests/medical-algorithms-have-a-race-problem/" class="grid-link">
+                        <img src="kidneys.png" alt="Illustration of two sillhouettes, one white and one black. The white sillhouette is next to a checkmark; the black sillhouette is next to a question mark.">
+                        <p>Some medical algorithms give doctors different results depending on whether or not a patient is Black. A group of docs and med students are pushing to remove race from one of these equations, which can help decide who is eligible for kidney transplants. This project was co-published with The Root. <span class="highlight">Read the investigation.</span></p>
+                        <small><em>Illustration: David Senior</em></small>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="past work">
+            <div class="text-columns">
+                <div>
+                    <h3>DISPATCHES FROM BEIRUT</h3>
+                    <ul class="no-bullets">
+                        <li>Lebanon’s Facebook vigilantes are "turning suspects into criminals in one click" <a href="https://www.theatlantic.com/international/archive/2018/03/the-moral-dilemma-of-civilian-justice-in-lebanon/555251/" class="highlight">The Atlantic</a></li>
+                        <li>A quiet campaign to map Lebanon’s mass graves before they’re destroyed <a href="https://www.theatlantic.com/international/archive/2018/04/lebanon-civil-war-burial-missing/558632/" class="highlight">The Atlantic</a></li>
+                        <li>Beirut tries to get back on the bike <a href="https://www.citylab.com/transportation/2017/09/beirut-tries-to-get-back-on-the-bike/540681/" class="highlight">CityLab</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>CULTURE</h3>
+                    <ul class="no-bullets">
+                        <li>As kids, two Guinean brothers invented a new script for their native language. Now they’re trying to get it on every smartphone <a href="https://www.theatlantic.com/technology/archive/2016/11/the-alphabet-that-will-save-a-people-from-disappearing/506987/" class="highlight">The Atlantic</a></li>
+                        <li>How Seattle’s Iranians kept their culture while ingraining into the city <a href="https://www.theatlantic.com/business/archive/2016/05/iranians-in-seattle/481401/" class="highlight">The Atlantic</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>POLITICS & POLICY</h3>
+                    <ul class="no-bullets">
+                        <li>Police can use a legal gray area to rob people of their belongings—without even charging them with a crime <a href="https://www.theatlantic.com/technology/archive/2016/08/how-police-use-a-legal-gray-area-to-rob-suspects-of-their-belongings/495740/" class="highlight">The Atlantic</a></li>
+                        <li>America’s post-9/11 “Muslim registry” <a href="https://www.theatlantic.com/technology/archive/2016/12/america-already-had-a-muslim-registry/511214/" class="highlight">The Atlantic</a></li>
+                        <li>After Trump’s Muslim ban, an army of attorneys descends on Dulles <a href="https://www.theatlantic.com/politics/archive/2017/01/an-army-of-lawyers-stands-by-to-help-at-dulles-airport/514853/" class="highlight">The Atlantic</a></li>
+                        <li>How New York’s top advertisers tried to fight ISIS propaganda <a href="https://www.theatlantic.com/technology/archive/2016/03/how-new-yorks-top-advertisers-are-helping-fight-terrorist-propaganda/473805/" class="highlight">The Atlantic</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>TECHNOLOGY</h3>
+                    <ul class="no-bullets">
+                        <li>A monumental tug-of-war over biased AI <a href="https://www.axios.com/ai-bias-c7bf3397-a870-4152-9395-83b6bf1e6a67.html" class="highlight">Axios</a></li>
+                        <li>Human workers are being automated like machines <a href="https://www.axios.com/ai-employee-surveillance-automating-humans-092f8c36-24bc-4efd-8d38-78f1c8a61e1f.html" class="highlight">Axios</a></li>
+                        <li>Facing ALS, a systems engineer built a smart home to preserve his independence <a href="https://nymag.com/intelligencer/smarthome/how-smart-homes-make-living-with-als-easier.html" class="highlight">NY Mag</a></li>
+                        <li>Will self-driving cars be able to navigate the roads where they’re most needed? <a href="https://www.wired.com/story/self-driving-cars-chaotic-cities-traffic/" class="highlight">Wired</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>PRIVACY</h3>
+                    <ul class="no-bullets">
+                        <li>Unregulated people-search services offer up personal information for cheap or free, with few safeguards <a href="https://www.theatlantic.com/technology/archive/2017/01/the-webs-many-search-engines-for-your-personal-information/513323/" class="highlight">The Atlantic</a></li>
+                        <li>In most states, your boss can track your location around the clock <a href="https://www.theatlantic.com/technology/archive/2017/01/employer-gps-tracking/512294/" class="highlight">The Atlantic</a></li>
+                        <li>People who most need digital privacy often can’t afford the smartphones that provide it <a href="https://www.theatlantic.com/technology/archive/2016/03/the-digital-security-divide/475590/" class="highlight">The Atlantic</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>SURVEILLANCE</h3>
+                    <ul class="no-bullets">
+                        <li>AI surveillance goes to school <a href="https://www.axios.com/ai-video-surveillance-schools-a5845755-9c68-480a-a4d6-5e075a4d17b4.html" class="highlight">Axios</a></li>
+                        <li>License-plate readers have helped police and lenders neighborhoods <a href="https://www.theatlantic.com/technology/archive/2016/04/how-license-plate-readers-have-helped-police-and-lenders-target-the-poor/479436/" class="highlight">The Atlantic</a></li>
+                        <li>How big data harms poor communities <a href="https://www.theatlantic.com/technology/archive/2016/04/how-big-data-harms-poor-communities/477423/" class="highlight">The Atlantic</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Here’s how to reach me:</h2>
+            <ul class="no-bullets-no-spacing">
+                <li>✉️ <a href="mailto:kavehw@stanford.edu">kavehw@stanford.edu</a></li>
+                <li>🐦 <a href="https://twitter.com/kavehwaddell">twitter.com/kavehwaddell</a></li>
+                <li>🔏 <a href="https://keybase.io/kavehwaddell">keybase.io/kavehwaddell</a></li>
+                <li>💬 ask for my number for Signal</li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        function toggleDarkMode(isDark) {
+            // apply dark mode based on passed parameter
+            document.body.classList.toggle('dark-mode', isDark);
+            document.getElementById('modeToggle').textContent = isDark ? '☀' : '☾';
+
+            // toggle dark mode for links and highlights
+            document.querySelectorAll('a, .highlight').forEach(function (elem) {
+                elem.classList.toggle('dark-mode', isDark);
+            });
+        }
+
+        document.getElementById('modeToggle').addEventListener('click', function (event) {
+            event.preventDefault();
+            // determine current state and toggle
+            var isCurrentlyDark = document.body.classList.contains('dark-mode');
+            toggleDarkMode(!isCurrentlyDark);
+        });
+
+        function initializeTheme() {
+            var prefersDarkMode = window.matchMedia('(prefers-color-scheme: dark)');
+            toggleDarkMode(prefersDarkMode.matches);
+
+            prefersDarkMode.addEventListener('change', function (e) {
+                toggleDarkMode(e.matches);
+            });
+        }
+        initializeTheme();
+    </script>
+
+</body>
+
+</html>
