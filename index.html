@@ -324,7 +324,7 @@
         function toggleDarkMode(isDark) {
             // apply dark mode based on passed parameter
             document.body.classList.toggle('dark-mode', isDark);
-            document.getElementById('modeToggle').textContent = isDark ? '☀' : '☾';
+            document.getElementById('modeToggle').textContent = isDark ? '\u2600\uFE0E' : '\u263E\uFE0E';
 
             // toggle dark mode for links and highlights
             document.querySelectorAll('a, .highlight').forEach(function (elem) {
