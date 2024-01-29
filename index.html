@@ -97,7 +97,7 @@
             color: #E57373;
         }
 
-        .grid-container {
+        .columns {
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
             gap: 2rem;
@@ -124,22 +124,12 @@
             object-fit: contain;
         }
 
-        .text-columns {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            column-gap: 2rem;
-        }
-
         @media screen and (max-width: 1000px) {
             body {
                 padding: 3rem 2rem;
             }
 
-            .grid-container {
-                grid-template-columns: 1fr 1fr;
-            }
-
-            .text-columns {
+            .columns {
                 grid-template-columns: 1fr 1fr;
             }
         }
@@ -149,11 +139,7 @@
                 padding: 1rem 2rem;
             }
 
-            .grid-container {
-                grid-template-columns: 1fr;
-            }
-
-            .text-columns {
+            .columns {
                 grid-template-columns: 1fr;
             }
         }
@@ -190,7 +176,7 @@
 
         <section id="featured">
             <h2>Here’s some of my reporting:</h2>
-            <div class="grid-container">
+            <div class="columns">
                 <div class="grid-item">
                     <a href="https://cr.org/amazonwarehouses" class="grid-link">
                         <figure class="image-container">
@@ -249,7 +235,7 @@
         </section>
 
         <section id="past work">
-            <div class="text-columns">
+            <div class="columns">
                 <div>
                     <h3>DISPATCHES FROM BEIRUT</h3>
                     <ul class="clips">
