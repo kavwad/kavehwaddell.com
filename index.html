@@ -87,15 +87,7 @@
         .grid-container {
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
-            gap: 1rem;
-        }
-
-        .grid-container>.grid-item:nth-child(3n+1) {
-            padding-left: 0;
-        }
-
-        .grid-container>.grid-item:nth-child(3n) {
-            padding-right: 0;
+            gap: 2rem;
         }
 
         .image-container {
@@ -119,11 +111,6 @@
             object-fit: contain;
         }
 
-        .grid-item {
-            padding-left: 1rem;
-            padding-right: 1rem;
-        }
-
         a.grid-link {
             display: block;
             color: inherit;
@@ -145,22 +132,6 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            .grid-container>.grid-item:nth-child(3n+1) {
-                padding-left: 10px;
-            }
-
-            .grid-container>.grid-item:nth-child(3n) {
-                padding-right: 10px;
-            }
-
-            .grid-container>.grid-item:nth-child(2n+1) {
-                padding-left: 0;
-            }
-
-            .grid-container>.grid-item:nth-child(2n) {
-                padding-right: 0;
-            }
-
             .text-columns {
                 grid-template-columns: 1fr 1fr;
             }
@@ -173,18 +144,6 @@
 
             .grid-container {
                 grid-template-columns: 1fr;
-            }
-
-            .grid-container>.grid-item {
-                padding: 1rem 0;
-            }
-
-            .grid-container>.grid-item:nth-child(3n+1) {
-                padding-left: 0;
-            }
-
-            .grid-container>.grid-item:nth-child(3n) {
-                padding-right: 0;
             }
 
             .text-columns {
