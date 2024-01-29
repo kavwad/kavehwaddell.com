@@ -59,13 +59,10 @@
         }
 
         figcaption {
-            font-size: 0.8em;
+            position: relative;
+            padding: 5px;
             font-style: italic;
-        }
-        
-        img {
-            width: 100%;
-            height: auto;
+            font-size: 0.8em;
         }
 
         .container {
@@ -78,8 +75,8 @@
         }
 
         .highlight {
-            color: #348f92;
             font-weight: bold;
+            color: #348f92;
             white-space: nowrap;
         }
 
@@ -99,6 +96,27 @@
 
         .grid-container>.grid-item:nth-child(3n) {
             padding-right: 0;
+        }
+
+        .image-container {
+            width: 100%;
+            position: relative;
+        }
+
+        .image-container::before {
+            content: '';
+            display: block;
+            width: 100%;
+            padding-top: 56.25%;
+        }
+
+        .image-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            bottom: 0;
+            object-fit: contain;
         }
 
         .grid-item {
@@ -226,54 +244,54 @@
             <div class="grid-container">
                 <div class="grid-item">
                     <a href="https://cr.org/amazonwarehouses" class="grid-link">
-                        <figure>
+                        <figure class="image-container">
                             <img src="amazon.jpg" alt="Photo of a large Amazon warehouse with residential houses in the foreground">
-                            <figcaption>Photo: Alex Welsh</figcaption>
+                            <figcaption>photo: Alex Welsh</figcaption>
                         </figure>
                         <p>Amazon opens most of its warehouses in neighborhoods with a disproportionately high number of people of color and low-income residents, bringing safety hazards, quality of life issues like potholes, clogged roads and noise, and airborne pollutants. This data-driven project was co-published with The Guardian. <span class="highlight">Read the investigation.</span></p>
                     </a>
                 </div>
                 <div class="grid-item">
                     <a href="https://www.consumerreports.org/algorithmic-bias/tenant-screening-reports-make-it-hard-to-bounce-back-from-tough-times/" class="grid-link">
-                        <figure>
+                        <figure class="image-container">
                             <img src="tenants.jpg" alt="Photo illustration in collage style with a keyhole, a photo of a person carrying boxes, and a tearout of an eviction notice">
-                            <figcaption>Photo illustration: Ricardo Santos</figcaption>
+                            <figcaption>photo illustration: Ricardo Santos</figcaption>
                         </figure>
                         <p>Tenant screening reports can make it really hard to find a decent apartment if you have certain criminal records, or if you’ve had an eviction filed against you, even if you won your eviction case or it was withdrawn. Black and Latinx renters are disproportionately likely to have those poisonous records. <span class="highlight">Read the investigation.</span></p>
                     </a>
                 </div>
                 <div class="grid-item">
                     <a href="https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879/" class="grid-link">
-                        <figure>
+                        <figure class="image-container">
                             <img src="captions.jpg" alt="Illustration with many speaking mouths arrayed across a white background with red boxes">
-                            <figcaption>Illustration: Klawe Rzeczy</figcaption>
+                            <figcaption>illustration: Klawe Rzeczy</figcaption>
                         </figure>
                         <p>Automated captions-like on YouTube or Zoom-often fall short, raising hurdles for users who are deaf or hard of hearing. And our in-depth testing found that they systematically perform worse for people whose first language isn’t English, even if they’re fluent. <span class="highlight">Read the investigation.</span></p>
                     </a>
                 </div>
                 <div class="grid-item">
                     <a href="https://www.consumerreports.org/car-insurance/why-your-education-and-job-could-mean-youre-paying-too-much-for-car-insurance/" class="grid-link">
-                        <figure>
+                        <figure class="image-container">
                             <img src="insurance.jpg" alt="Illustration of two women placing coins in large hands near their cars. The woman with a mortarboard is paying one coin; the woman with a construction hat is paying three.">
-                            <figcaption>Illustration: Laura Liedo</figcaption>
+                            <figcaption>illustration: Laura Liedo</figcaption>
                         </figure>
                         <p>Several major auto insurers charge more to drivers with less education or lower-paying jobs. Sometimes it’s hundreds of dollars more a year, our experiment found. Systemic racism and economic inequality mean these disparities stand to hit drivers of color hardest. <span class="highlight">Read the investigation.</span></p>
                     </a>
                 </div>
                 <div class="grid-item">
                     <a href="https://www.consumerreports.org/health/supplements/dangerous-illegal-supplements-promoted-on-facebook-a6605223059/" class="grid-link">
-                        <figure>
+                        <figure class="image-container">
                             <img src="supplements.jpg" alt="Photo illustration of a Facebook post advertising supplements, surrounded by marketing slogans like 'Ace your exams!'">
-                            <figcaption>Photo illustration: Israel G. Vargas</figcaption>
+                            <figcaption>photo illustration: Israel G. Vargas</figcaption>
                         </figure>
                         <p>Marketers regularly use Facebook to promote dangerous or illegal supplements. In some cases, we found, theyially harmful ads directly at vulnerable populations, such as people searching for information about diabetes, or at young students interested in the STEM field. <span class="highlight">Read the investigation.</span></p>
                     </a>
                 </div>
                 <div class="grid-item">
                     <a href="https://www.consumerreports.org/medical-tests/medical-algorithms-have-a-race-problem/" class="grid-link">
-                        <figure>
+                        <figure class="image-container">
                             <img src="kidneys.jpg" alt="Illustration of two sillhouettes, one white and one black. The white sillhouette is next to a checkmark; the black sillhouette is next to a question mark.">
-                            <figcaption>Illustration: David Senior</figcaption>
+                            <figcaption>illustration: David Senior</figcaption>
                         </figure>
                         <p>Some medical algorithms give doctors different results depending on whether or not a patient is Black. A group of docs and med students are pushing to remove race from one of these equations, which can help decide who is eligible for kidney transplants. This project was co-published with The Root. <span class="highlight">Read the investigation.</span></p>
                     </a>
