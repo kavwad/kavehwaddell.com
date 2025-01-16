@@ -31,6 +31,31 @@
             color: var(--bg-light);
         }
 
+        body #code {
+            font-family: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono", "Roboto Mono", "Oxygen Mono", "Ubuntu Monospace", "Source Code Pro", "Fira Mono", "Droid Sans Mono", "Courier New", monospace, 'SF Mono', 'Segoe UI Mono', 'Roboto Mono';
+            font-size: 1rem;
+            padding: 0 1rem;
+        }
+        
+        body:not(.dark-mode) #code {
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+        }
+        
+        body:not(.dark-mode) #code a{
+            color: var(--link-dark);
+        }
+
+        body.dark-mode #code {
+            background-color: var(--bg-light);
+            color: var(--text-light);
+        }
+
+        body.dark-mode #code a {
+            color: var(--link-light);
+        }
+
+
         h1 {
             font-size: 3em;
             font-weight: 900;
@@ -85,6 +110,15 @@
 
         section {
             margin: 3rem 0;
+        }
+
+        #code {
+            grid-column: 3 / 4;
+            align-self: center;
+        }
+
+        #code ul li {
+            margin-bottom: 0.1rem;
         }
 
         figure {
@@ -142,6 +176,10 @@
             .columns {
                 grid-template-columns: 1fr 1fr;
             }
+
+            #code {
+                grid-column: span 1;
+            }
         }
 
         @media screen and (max-width: 700px) {
@@ -151,6 +189,10 @@
 
             .columns {
                 grid-template-columns: 1fr;
+            }
+
+            #code, #contact {
+                margin: 1rem 0;
             }
         }
 
@@ -166,6 +208,10 @@
 
             #past-work .columns {
                 gap: 0;
+            }
+
+            #code, #contact {
+                margin: 0;
             }
         }
     </style>
@@ -306,15 +352,29 @@
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Here’s how to reach me:</h2>
-            <ul>
-                <li>✉️ <a href="mailto:kaveh@verso.ink">kaveh@verso.ink</a></li>
-                <li>🐦 <a href="https://x.com/kavehwaddell">x.com/kavehwaddell</a></li>
-                <li>📇 <a href="https://www.linkedin.com/in/kavehwaddell">linkedin.com/in/kavehwaddell</a></li>
-                <!-- <li>🔏 <a href="https://keybase.io/kavehwaddell">keybase.io/kavehwaddell</a></li> -->
-                <!-- <li>💬 ask for my number to <a href="https://signal.org">Signal</a></li> -->
-            </ul>
+        <div class="columns">
+            <section id="contact">
+                <h2>Here’s how to reach me:</h2>
+                <ul>
+                    <li>✉️ <a href="mailto:kaveh@verso.ink">kaveh@verso.ink</a></li>
+                    <li>📇 <a href="https://www.linkedin.com/in/kavehwaddell">linkedin.com/in/kavehwaddell</a></li>
+                    <!-- <li>🐦 <a href="https://x.com/kavehwaddell">x.com/kavehwaddell</a></li> -->
+                    <!-- <li>🔏 <a href="https://keybase.io/kavehwaddell">keybase.io/kavehwaddell</a></li> -->
+                    <!-- <li>💬 ask for my number to <a href="https://signal.org">Signal</a></li> -->
+                </ul>
+            </section>
+
+            <section id="code">
+                <h2>Code corner</h2>
+                <ul>
+                    <li>🚃 <a href="https://transit.kavehwaddell.com">transit trips</a></li>
+                    <li>🦉 <a href="http://kavbirdypi.narwhal-coho.ts.net/">backyard birds</a></li>
+                    <li>🏥 <a href="https://github.com/kavwad/insurance_comparison">insurance info</a></li>
+                    <li>&nbsp;</li>
+                    <li>😺 <a href="https://github.com/kavwad">github.com/kavwad</a></li>
+                </ul>
+            </section>
+        </div>
         </section>
     </div>
 
