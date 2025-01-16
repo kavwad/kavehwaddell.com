@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_eb0f6a27b906569c5f0797030c71f5e8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_eb0f6a27b906569c5f0797030c71f5e8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_eb0f6a27b906569c5f0797030c71f5e8 = L.map(
+                "map_eb0f6a27b906569c5f0797030c71f5e8",
+                {
+                    center: [0.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 1,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_869412da26628d4458b8aa748411ecb2 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_869412da26628d4458b8aa748411ecb2.addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+            map_eb0f6a27b906569c5f0797030c71f5e8.fitBounds(
+                [[37.742309571, -122.487026058], [37.788694098, -122.434066064], [37.742309571, -122.487026058], [37.781048688, -122.459861033], [37.769537635, -122.402541883], [37.742790879, -122.478164076], [37.769681312, -122.403247483], [37.782233381, -122.486278204], [37.742309571, -122.487026058], [37.763562685, -122.432729467], [37.768000507, -122.387562637], [37.767727001, -122.387812968], [37.775720728, -122.422588258], [37.76377875, -122.466682355], [37.714073986, -122.469095452], [37.755196418, -122.419532713], [37.764722005, -122.431986016], [37.797697462, -122.429186551], [37.772159263, -122.431984319], [37.76292101, -122.465916391], [37.760136202, -122.435305993], [37.754104321, -122.48029835], [37.783339339, -122.461413227], [37.761894996, -122.421926304], [37.789324713, -122.433633005], [37.775600947, -122.494505069], [37.775600947, -122.494505069], [37.747393017, -122.459535209], [37.783265318, -122.46302096], [37.751297745, -122.430050356], [37.751297745, -122.430050356], [37.778648244, -122.41529095]],
+                {}
+            );
+        
+    
+            var marker_2afbf94fba8cdfd04d7347c5d77df355 = L.marker(
+                [37.742309571, -122.487026058],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_5244072df12445f09d64558c5c207b9d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_68e26e904b913d14c16e4d6d69451259 = $(`<div id="html_68e26e904b913d14c16e4d6d69451259" style="width: 100.0%; height: 100.0%;">Dumpling Kitchen</div>`)[0];
+                popup_5244072df12445f09d64558c5c207b9d.setContent(html_68e26e904b913d14c16e4d6d69451259);
+            
+        
+
+        marker_2afbf94fba8cdfd04d7347c5d77df355.bindPopup(popup_5244072df12445f09d64558c5c207b9d)
+        ;
+
+        
+    
+    
+            var marker_3723914ff31984f3d912349bffff01ed = L.marker(
+                [37.788694098, -122.434066064],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_a0a5ee35c58e3e3e665b6573fb0e415e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_246bf5a801c7f942633841f5ceac41c3 = $(`<div id="html_246bf5a801c7f942633841f5ceac41c3" style="width: 100.0%; height: 100.0%;">Dumplings And Buns</div>`)[0];
+                popup_a0a5ee35c58e3e3e665b6573fb0e415e.setContent(html_246bf5a801c7f942633841f5ceac41c3);
+            
+        
+
+        marker_3723914ff31984f3d912349bffff01ed.bindPopup(popup_a0a5ee35c58e3e3e665b6573fb0e415e)
+        ;
+
+        
+    
+    
+            var marker_d56a2c96e43127ee724f965f8813e848 = L.marker(
+                [37.742309571, -122.487026058],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_36a2681966f3972f016cd45c46dc5493 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_cd946d930eff3a88f7697db7863a4281 = $(`<div id="html_cd946d930eff3a88f7697db7863a4281" style="width: 100.0%; height: 100.0%;">Dumpling Kitchen</div>`)[0];
+                popup_36a2681966f3972f016cd45c46dc5493.setContent(html_cd946d930eff3a88f7697db7863a4281);
+            
+        
+
+        marker_d56a2c96e43127ee724f965f8813e848.bindPopup(popup_36a2681966f3972f016cd45c46dc5493)
+        ;
+
+        
+    
+    
+            var marker_5a2b65ebe93e898edcfa768fd201a58c = L.marker(
+                [37.781048688, -122.459861033],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_82a8240550e57691542f5b5736aa6414 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9c85fedfcfc305d55e85ea7626284c26 = $(`<div id="html_9c85fedfcfc305d55e85ea7626284c26" style="width: 100.0%; height: 100.0%;">Dumpling Baby China Bistro</div>`)[0];
+                popup_82a8240550e57691542f5b5736aa6414.setContent(html_9c85fedfcfc305d55e85ea7626284c26);
+            
+        
+
+        marker_5a2b65ebe93e898edcfa768fd201a58c.bindPopup(popup_82a8240550e57691542f5b5736aa6414)
+        ;
+
+        
+    
+    
+            var marker_faa31cfdc51769a099e3a520f5daaeaf = L.marker(
+                [37.769537635, -122.402541883],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_880452a24f322bc295a586572be09a35 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_283ed12f13415527fdf3f93cf8734e39 = $(`<div id="html_283ed12f13415527fdf3f93cf8734e39" style="width: 100.0%; height: 100.0%;">Dumpling Time</div>`)[0];
+                popup_880452a24f322bc295a586572be09a35.setContent(html_283ed12f13415527fdf3f93cf8734e39);
+            
+        
+
+        marker_faa31cfdc51769a099e3a520f5daaeaf.bindPopup(popup_880452a24f322bc295a586572be09a35)
+        ;
+
+        
+    
+    
+            var marker_b4242c9fcbf3442fc2dae5a403659da3 = L.marker(
+                [37.742790879, -122.478164076],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_d0b4de1d25171e80a734811075f3c6de = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ab31dd52c1fd369ebdb58187bf0385dd = $(`<div id="html_ab31dd52c1fd369ebdb58187bf0385dd" style="width: 100.0%; height: 100.0%;">Dumpling Specialist</div>`)[0];
+                popup_d0b4de1d25171e80a734811075f3c6de.setContent(html_ab31dd52c1fd369ebdb58187bf0385dd);
+            
+        
+
+        marker_b4242c9fcbf3442fc2dae5a403659da3.bindPopup(popup_d0b4de1d25171e80a734811075f3c6de)
+        ;
+
+        
+    
+    
+            var marker_8803b9038e44bfbdf9f4a2941ae0cbdf = L.marker(
+                [37.769681312, -122.403247483],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_f5d7015b2cb9766394b7053b20db01f2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5e52576fa3eeae7c225399ed4d0305b6 = $(`<div id="html_5e52576fa3eeae7c225399ed4d0305b6" style="width: 100.0%; height: 100.0%;">Dumpling Time Express</div>`)[0];
+                popup_f5d7015b2cb9766394b7053b20db01f2.setContent(html_5e52576fa3eeae7c225399ed4d0305b6);
+            
+        
+
+        marker_8803b9038e44bfbdf9f4a2941ae0cbdf.bindPopup(popup_f5d7015b2cb9766394b7053b20db01f2)
+        ;
+
+        
+    
+    
+            var marker_ce8d1aada91d2caf4ee65371809fde5a = L.marker(
+                [37.782233381, -122.486278204],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_05969d1c32fe5a3bb5d637aa03283761 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_76633b5af5d6122a9ac48cbb29a6c324 = $(`<div id="html_76633b5af5d6122a9ac48cbb29a6c324" style="width: 100.0%; height: 100.0%;">Dumpling Alley</div>`)[0];
+                popup_05969d1c32fe5a3bb5d637aa03283761.setContent(html_76633b5af5d6122a9ac48cbb29a6c324);
+            
+        
+
+        marker_ce8d1aada91d2caf4ee65371809fde5a.bindPopup(popup_05969d1c32fe5a3bb5d637aa03283761)
+        ;
+
+        
+    
+    
+            var marker_ec973d7fef5977c0eba16eff8aa03add = L.marker(
+                [37.742309571, -122.487026058],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_eb3e6899d1b5d80837c364f27e27419e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ccd375cd1c46350b440fec793b9d436d = $(`<div id="html_ccd375cd1c46350b440fec793b9d436d" style="width: 100.0%; height: 100.0%;">Dumpling Kitchen</div>`)[0];
+                popup_eb3e6899d1b5d80837c364f27e27419e.setContent(html_ccd375cd1c46350b440fec793b9d436d);
+            
+        
+
+        marker_ec973d7fef5977c0eba16eff8aa03add.bindPopup(popup_eb3e6899d1b5d80837c364f27e27419e)
+        ;
+
+        
+    
+    
+            var marker_8aa6103de044551ac73a598bfb61f429 = L.marker(
+                [37.763562685, -122.432729467],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_fa52ac56b110ea255fad0ad3f17488f3 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_228c2c31175e5fa70a2c5d1ac9631fdc = $(`<div id="html_228c2c31175e5fa70a2c5d1ac9631fdc" style="width: 100.0%; height: 100.0%;">Dumpling House</div>`)[0];
+                popup_fa52ac56b110ea255fad0ad3f17488f3.setContent(html_228c2c31175e5fa70a2c5d1ac9631fdc);
+            
+        
+
+        marker_8aa6103de044551ac73a598bfb61f429.bindPopup(popup_fa52ac56b110ea255fad0ad3f17488f3)
+        ;
+
+        
+    
+    
+            var marker_f482cb0bdd04a349f634deec33763484 = L.marker(
+                [37.768000507, -122.387562637],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_40677a4683df2a320c6c94c808f1c905 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_79763772d8cba4d6b7e1e05580ec24c6 = $(`<div id="html_79763772d8cba4d6b7e1e05580ec24c6" style="width: 100.0%; height: 100.0%;">Dumpling Time</div>`)[0];
+                popup_40677a4683df2a320c6c94c808f1c905.setContent(html_79763772d8cba4d6b7e1e05580ec24c6);
+            
+        
+
+        marker_f482cb0bdd04a349f634deec33763484.bindPopup(popup_40677a4683df2a320c6c94c808f1c905)
+        ;
+
+        
+    
+    
+            var marker_f94e3fdac3e49ec4c3d98c087c8afd86 = L.marker(
+                [37.767727001, -122.387812968],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_582cf066fe6046dbd68059bbb081a43d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7175d8cc43e4ba573c80009417d6372a = $(`<div id="html_7175d8cc43e4ba573c80009417d6372a" style="width: 100.0%; height: 100.0%;">Dumpling Time</div>`)[0];
+                popup_582cf066fe6046dbd68059bbb081a43d.setContent(html_7175d8cc43e4ba573c80009417d6372a);
+            
+        
+
+        marker_f94e3fdac3e49ec4c3d98c087c8afd86.bindPopup(popup_582cf066fe6046dbd68059bbb081a43d)
+        ;
+
+        
+    
+    
+            var marker_2a49133962bfcdcb031864d2cd360675 = L.marker(
+                [37.775720728, -122.422588258],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_fb424c66705fccbd03d849497c948d0d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9628bf87a5bb8157a20ab633d08ffedc = $(`<div id="html_9628bf87a5bb8157a20ab633d08ffedc" style="width: 100.0%; height: 100.0%;">Dumpling Home</div>`)[0];
+                popup_fb424c66705fccbd03d849497c948d0d.setContent(html_9628bf87a5bb8157a20ab633d08ffedc);
+            
+        
+
+        marker_2a49133962bfcdcb031864d2cd360675.bindPopup(popup_fb424c66705fccbd03d849497c948d0d)
+        ;
+
+        
+    
+    
+            var marker_829fac050396fe99f4eb1ae471a6c032 = L.marker(
+                [37.76377875, -122.466682355],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_cb02831979530791a8233d28c7b86027 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_daeedba592ffc7f78f6db359843f457b = $(`<div id="html_daeedba592ffc7f78f6db359843f457b" style="width: 100.0%; height: 100.0%;">Dumpling Park</div>`)[0];
+                popup_cb02831979530791a8233d28c7b86027.setContent(html_daeedba592ffc7f78f6db359843f457b);
+            
+        
+
+        marker_829fac050396fe99f4eb1ae471a6c032.bindPopup(popup_cb02831979530791a8233d28c7b86027)
+        ;
+
+        
+    
+    
+            var marker_8586aad2361f7876ba1c15f292ecc80d = L.marker(
+                [37.714073986, -122.469095452],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_ca8e165d9252f7b9c378013e64c0d394 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5f81ecd4b9188f8d4091b4e9525c0d50 = $(`<div id="html_5f81ecd4b9188f8d4091b4e9525c0d50" style="width: 100.0%; height: 100.0%;">Dumpling 101</div>`)[0];
+                popup_ca8e165d9252f7b9c378013e64c0d394.setContent(html_5f81ecd4b9188f8d4091b4e9525c0d50);
+            
+        
+
+        marker_8586aad2361f7876ba1c15f292ecc80d.bindPopup(popup_ca8e165d9252f7b9c378013e64c0d394)
+        ;
+
+        
+    
+    
+            var marker_b6b32e27ae6d6c611ae4d7d626bf09b3 = L.marker(
+                [37.755196418, -122.419532713],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_3dc5b602645400b8d906564da4cca3eb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_e20a7d35f663aeb4ee943e119baab287 = $(`<div id="html_e20a7d35f663aeb4ee943e119baab287" style="width: 100.0%; height: 100.0%;">Dumpling Club</div>`)[0];
+                popup_3dc5b602645400b8d906564da4cca3eb.setContent(html_e20a7d35f663aeb4ee943e119baab287);
+            
+        
+
+        marker_b6b32e27ae6d6c611ae4d7d626bf09b3.bindPopup(popup_3dc5b602645400b8d906564da4cca3eb)
+        ;
+
+        
+    
+    
+            var marker_b9f70654613b94c318ec8c0d01835276 = L.marker(
+                [37.764722005, -122.431986016],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_659b37bb48cfcc2798b64ec6749097f1 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_940bf47dfba4191e58a5037281377b80 = $(`<div id="html_940bf47dfba4191e58a5037281377b80" style="width: 100.0%; height: 100.0%;">Dumpling Club</div>`)[0];
+                popup_659b37bb48cfcc2798b64ec6749097f1.setContent(html_940bf47dfba4191e58a5037281377b80);
+            
+        
+
+        marker_b9f70654613b94c318ec8c0d01835276.bindPopup(popup_659b37bb48cfcc2798b64ec6749097f1)
+        ;
+
+        
+    
+    
+            var marker_708c0d18a716ded432ba505266108ff7 = L.marker(
+                [37.797697462, -122.429186551],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_6824576f636300eab7a598614e796de9 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2ecd7687c34e888bd5b5f5b456b17a7f = $(`<div id="html_2ecd7687c34e888bd5b5f5b456b17a7f" style="width: 100.0%; height: 100.0%;">Dumpling Union</div>`)[0];
+                popup_6824576f636300eab7a598614e796de9.setContent(html_2ecd7687c34e888bd5b5f5b456b17a7f);
+            
+        
+
+        marker_708c0d18a716ded432ba505266108ff7.bindPopup(popup_6824576f636300eab7a598614e796de9)
+        ;
+
+        
+    
+    
+            var marker_4d6c6d6a35d9469e98be544eb4eb01e5 = L.marker(
+                [37.772159263, -122.431984319],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_54cc1929a3d81366be63764c7e95a745 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2de62a09984cacba1dabcb882fd0a1f9 = $(`<div id="html_2de62a09984cacba1dabcb882fd0a1f9" style="width: 100.0%; height: 100.0%;">Dumpling Union</div>`)[0];
+                popup_54cc1929a3d81366be63764c7e95a745.setContent(html_2de62a09984cacba1dabcb882fd0a1f9);
+            
+        
+
+        marker_4d6c6d6a35d9469e98be544eb4eb01e5.bindPopup(popup_54cc1929a3d81366be63764c7e95a745)
+        ;
+
+        
+    
+    
+            var marker_8d7643713e6187137b3b823162a275ad = L.marker(
+                [37.76292101, -122.465916391],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_7f4db930a4df1d2607f0a0b8881b0bfc = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_484fcb5bec055ed295d8bd527bce2afc = $(`<div id="html_484fcb5bec055ed295d8bd527bce2afc" style="width: 100.0%; height: 100.0%;">Dumpling Baby China Bistro</div>`)[0];
+                popup_7f4db930a4df1d2607f0a0b8881b0bfc.setContent(html_484fcb5bec055ed295d8bd527bce2afc);
+            
+        
+
+        marker_8d7643713e6187137b3b823162a275ad.bindPopup(popup_7f4db930a4df1d2607f0a0b8881b0bfc)
+        ;
+
+        
+    
+    
+            var marker_50522424f8b2633f12f097102b39c9f5 = L.marker(
+                [37.760136202, -122.435305993],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_280b1dbb831f0b9a83ee957ab736fc78 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_70f8300ca153fff95dbb5fe476299dca = $(`<div id="html_70f8300ca153fff95dbb5fe476299dca" style="width: 100.0%; height: 100.0%;">Dumpling Kitchen II</div>`)[0];
+                popup_280b1dbb831f0b9a83ee957ab736fc78.setContent(html_70f8300ca153fff95dbb5fe476299dca);
+            
+        
+
+        marker_50522424f8b2633f12f097102b39c9f5.bindPopup(popup_280b1dbb831f0b9a83ee957ab736fc78)
+        ;
+
+        
+    
+    
+            var marker_db69782141dc3843ed102ae5a76d7e89 = L.marker(
+                [37.754104321, -122.48029835],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_ecc4b54bf7f39d1cc940c5b30c095709 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_44a69c4fe293cc4baab2fc4234638295 = $(`<div id="html_44a69c4fe293cc4baab2fc4234638295" style="width: 100.0%; height: 100.0%;">Dumpling Bites</div>`)[0];
+                popup_ecc4b54bf7f39d1cc940c5b30c095709.setContent(html_44a69c4fe293cc4baab2fc4234638295);
+            
+        
+
+        marker_db69782141dc3843ed102ae5a76d7e89.bindPopup(popup_ecc4b54bf7f39d1cc940c5b30c095709)
+        ;
+
+        
+    
+    
+            var marker_8845194b5fcb07fced3d4d452e6c29ec = L.marker(
+                [37.783339339, -122.461413227],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_dc28ccac3687b5d99485041afb3ec4ed = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_37d9d2d66e007b60e20a50bab9dd4004 = $(`<div id="html_37d9d2d66e007b60e20a50bab9dd4004" style="width: 100.0%; height: 100.0%;">Dumpling Stop</div>`)[0];
+                popup_dc28ccac3687b5d99485041afb3ec4ed.setContent(html_37d9d2d66e007b60e20a50bab9dd4004);
+            
+        
+
+        marker_8845194b5fcb07fced3d4d452e6c29ec.bindPopup(popup_dc28ccac3687b5d99485041afb3ec4ed)
+        ;
+
+        
+    
+    
+            var marker_7edff517a7d9beef6a31b085ca8243d6 = L.marker(
+                [37.761894996, -122.421926304],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_25b6789a53fd8d1f4627e903608e66c8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_efa5eb78da1158805a7db7948095ff21 = $(`<div id="html_efa5eb78da1158805a7db7948095ff21" style="width: 100.0%; height: 100.0%;">Dumpling Story</div>`)[0];
+                popup_25b6789a53fd8d1f4627e903608e66c8.setContent(html_efa5eb78da1158805a7db7948095ff21);
+            
+        
+
+        marker_7edff517a7d9beef6a31b085ca8243d6.bindPopup(popup_25b6789a53fd8d1f4627e903608e66c8)
+        ;
+
+        
+    
+    
+            var marker_3d03b383a258940a3539f20a49d31c98 = L.marker(
+                [37.789324713, -122.433633005],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_d97bdde0d6637591d9e8bb562c502b01 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_526f72f457e29a880b8910e489853788 = $(`<div id="html_526f72f457e29a880b8910e489853788" style="width: 100.0%; height: 100.0%;">Dumpling Story</div>`)[0];
+                popup_d97bdde0d6637591d9e8bb562c502b01.setContent(html_526f72f457e29a880b8910e489853788);
+            
+        
+
+        marker_3d03b383a258940a3539f20a49d31c98.bindPopup(popup_d97bdde0d6637591d9e8bb562c502b01)
+        ;
+
+        
+    
+    
+            var marker_5533642522447cfba65fd0797595502c = L.marker(
+                [37.775600947, -122.494505069],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_7b9dd37df2265a31f039c3fd42571148 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_aef94ba1171c813a068fc71d0fc54923 = $(`<div id="html_aef94ba1171c813a068fc71d0fc54923" style="width: 100.0%; height: 100.0%;">Dumpling Dynasty</div>`)[0];
+                popup_7b9dd37df2265a31f039c3fd42571148.setContent(html_aef94ba1171c813a068fc71d0fc54923);
+            
+        
+
+        marker_5533642522447cfba65fd0797595502c.bindPopup(popup_7b9dd37df2265a31f039c3fd42571148)
+        ;
+
+        
+    
+    
+            var marker_1aea5bfe9e9d899b9cbc5b14e9d77990 = L.marker(
+                [37.775600947, -122.494505069],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_5305f5c8d7432b26062b970845955987 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9394c010029a9e5f07dde02058b83c8a = $(`<div id="html_9394c010029a9e5f07dde02058b83c8a" style="width: 100.0%; height: 100.0%;">Dumpling Dynasty</div>`)[0];
+                popup_5305f5c8d7432b26062b970845955987.setContent(html_9394c010029a9e5f07dde02058b83c8a);
+            
+        
+
+        marker_1aea5bfe9e9d899b9cbc5b14e9d77990.bindPopup(popup_5305f5c8d7432b26062b970845955987)
+        ;
+
+        
+    
+    
+            var marker_610f3dc08e54f0ef81286f5ed1ce9826 = L.marker(
+                [37.747393017, -122.459535209],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_fb4773d31e1537e25d909cfe3482a79b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d876d69801c36cdab8fdbca39ec2b654 = $(`<div id="html_d876d69801c36cdab8fdbca39ec2b654" style="width: 100.0%; height: 100.0%;">Dumpling Zone</div>`)[0];
+                popup_fb4773d31e1537e25d909cfe3482a79b.setContent(html_d876d69801c36cdab8fdbca39ec2b654);
+            
+        
+
+        marker_610f3dc08e54f0ef81286f5ed1ce9826.bindPopup(popup_fb4773d31e1537e25d909cfe3482a79b)
+        ;
+
+        
+    
+    
+            var marker_b6a969608812968ce8545d1781917ca2 = L.marker(
+                [37.783265318, -122.46302096],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_046098e08c37a62e4d4ab04c43404845 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_f1a07bfdb9d4a76c578f5a67bf1eb8b1 = $(`<div id="html_f1a07bfdb9d4a76c578f5a67bf1eb8b1" style="width: 100.0%; height: 100.0%;">Dumpling Bistro</div>`)[0];
+                popup_046098e08c37a62e4d4ab04c43404845.setContent(html_f1a07bfdb9d4a76c578f5a67bf1eb8b1);
+            
+        
+
+        marker_b6a969608812968ce8545d1781917ca2.bindPopup(popup_046098e08c37a62e4d4ab04c43404845)
+        ;
+
+        
+    
+    
+            var marker_7e05eba16248e300255ba35e85821de9 = L.marker(
+                [37.751297745, -122.430050356],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_000cecbc863574cc9d968f9d6466aee4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_556ad8433d4a3c1a9195f68417c73eb5 = $(`<div id="html_556ad8433d4a3c1a9195f68417c73eb5" style="width: 100.0%; height: 100.0%;">Dumpling Kitchen Noe Valley</div>`)[0];
+                popup_000cecbc863574cc9d968f9d6466aee4.setContent(html_556ad8433d4a3c1a9195f68417c73eb5);
+            
+        
+
+        marker_7e05eba16248e300255ba35e85821de9.bindPopup(popup_000cecbc863574cc9d968f9d6466aee4)
+        ;
+
+        
+    
+    
+            var marker_1845355ca392e948ab30e1f20034b20f = L.marker(
+                [37.751297745, -122.430050356],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_f19604c3535d0a20e98cb9974b75c958 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_86bd7b81c425ff3481e2a84464e16385 = $(`<div id="html_86bd7b81c425ff3481e2a84464e16385" style="width: 100.0%; height: 100.0%;">Dumpling Kitchen Noe Valley</div>`)[0];
+                popup_f19604c3535d0a20e98cb9974b75c958.setContent(html_86bd7b81c425ff3481e2a84464e16385);
+            
+        
+
+        marker_1845355ca392e948ab30e1f20034b20f.bindPopup(popup_f19604c3535d0a20e98cb9974b75c958)
+        ;
+
+        
+    
+    
+            var marker_9047bd92f7dcdacd768f5f90bee71349 = L.marker(
+                [37.778648244, -122.41529095],
+                {}
+            ).addTo(map_eb0f6a27b906569c5f0797030c71f5e8);
+        
+    
+        var popup_f7babeed62a8557a9e3f2f22d1b73b65 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_64be91e16908dc8f287ea678bde4f4f8 = $(`<div id="html_64be91e16908dc8f287ea678bde4f4f8" style="width: 100.0%; height: 100.0%;">Dumpling House Mongolian Cuisine</div>`)[0];
+                popup_f7babeed62a8557a9e3f2f22d1b73b65.setContent(html_64be91e16908dc8f287ea678bde4f4f8);
+            
+        
+
+        marker_9047bd92f7dcdacd768f5f90bee71349.bindPopup(popup_f7babeed62a8557a9e3f2f22d1b73b65)
+        ;
+
+        
+    
+</script>
+</html>
