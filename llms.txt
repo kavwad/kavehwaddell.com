@@ -1,0 +1,22 @@
+# Kaveh Waddell
+
+> Journalist and co-founder of Verso (https://verso.ink), an AI studio for newsrooms and nonprofits.
+
+Kaveh built Verso with Patrick Swanson during a 2023–24 John S. Knight journalism fellowship and Human-Centered AI fellowship at Stanford University. Verso trains organizations on generative AI, consults on AI strategy, and designs and builds AI systems for reporting, production, and audience engagement.
+
+Previously he was an investigative journalist at Consumer Reports' Digital Lab, a staff writer at Axios and The Atlantic, and a freelance reporter in Beirut, Lebanon.
+
+## Selected investigations
+
+- [Amazon warehouses and the communities around them](https://cr.org/amazonwarehouses): Consumer Reports, co-published with The Guardian
+- [Tenant screening reports](https://www.consumerreports.org/algorithmic-bias/tenant-screening-reports-make-it-hard-to-bounce-back-from-tough-times/): Consumer Reports
+- [Automated captions fall short](https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879/): Consumer Reports
+- [Car insurance pricing by education and job](https://www.consumerreports.org/car-insurance/why-your-education-and-job-could-mean-youre-paying-too-much-for-car-insurance/): Consumer Reports
+- [Illegal supplements promoted on Facebook](https://www.consumerreports.org/health/supplements/dangerous-illegal-supplements-promoted-on-facebook-a6605223059/): Consumer Reports
+- [Race in medical algorithms](https://www.consumerreports.org/medical-tests/medical-algorithms-have-a-race-problem/): Consumer Reports, co-published with The Root
+
+## Contact
+
+- Email: kaveh@verso.ink
+- LinkedIn: https://www.linkedin.com/in/kavehwaddell
+- GitHub: https://github.com/kavwad
