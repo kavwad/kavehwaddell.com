@@ -25,10 +25,8 @@
             --highlight-dark: rgba(229, 115, 115, 0.2);
         }
 
-        /* Semantic colors. The page uses one palette; the code corner is
-           deliberately inverted, so it always gets the other one. */
-        body,
-        .dark-mode #code {
+        /* Semantic colors, swapped by the dark-mode class on body. */
+        body {
             --bg: var(--bg-light);
             --text: var(--text-light);
             --text-muted: var(--text-muted-light);
@@ -37,8 +35,7 @@
             --highlight: var(--highlight-light);
         }
 
-        body.dark-mode,
-        #code {
+        body.dark-mode {
             --bg: var(--bg-dark);
             --text: var(--text-dark);
             --text-muted: var(--text-muted-dark);
@@ -53,28 +50,6 @@
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif;
             font-size: 1.1rem;
             color: var(--text);
-        }
-
-        #code {
-            grid-column: 3 / 4;
-            align-self: center;
-            font-family: ui-monospace, Menlo, Monaco, "Cascadia Mono", monospace;
-            font-size: 1rem;
-            padding: 0 1rem;
-            background-color: var(--bg);
-            color: var(--text);
-        }
-
-        #code a {
-            background-image: none;
-        }
-
-        #code a:hover {
-            color: var(--link-hover);
-        }
-
-        #code ul li {
-            margin-bottom: 0.1rem;
         }
 
         h1 {
@@ -237,9 +212,6 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            #code {
-                grid-column: span 1;
-            }
         }
 
         @media screen and (max-width: 700px) {
@@ -251,7 +223,7 @@
                 grid-template-columns: 1fr;
             }
 
-            #code, #contact {
+            #contact {
                 margin: 1rem 0;
             }
         }
@@ -270,7 +242,7 @@
                 gap: 0;
             }
 
-            #code, #contact {
+            #contact {
                 margin: 0;
             }
         }
@@ -289,7 +261,7 @@
                 Verso trains organizations on generative AI, consults on AI strategy, and designs and builds AI systems for reporting, production, and audience engagement.
             </p>
             <p>
-                I built Verso with <a href="http://patrickdswanson.com">Patrick Swanson</a> during my 2023–24 <a href="https://jsk.stanford.edu">John S. Knight journalism fellowship</a> and <a href="https://hai.stanford.edu">Human-Centered AI fellowship</a> at Stanford University.
+                I built Verso with <a href="https://patrickswanson.com">Patrick Swanson</a> during my 2023–24 <a href="https://jsk.stanford.edu">John S. Knight journalism fellowship</a> and <a href="https://hai.stanford.edu">Human-Centered AI fellowship</a> at Stanford University.
             </p>
             <p>
                 Previously, I was an investigative journalist at <a href="https://lab.cr.org/">Consumer Reports' Digital Lab</a>, a staff writer at <a href="https://www.axios.com/authors/KWaddell">Axios</a> and <a href="https://www.theatlantic.com/author/kaveh-waddell/">The Atlantic</a>, and a freelance reporter in Beirut, Lebanon.
@@ -410,29 +382,17 @@
             </div>
         </section>
 
-        <div class="columns">
-            <section id="contact">
-                <h2>Here’s how to reach me:</h2>
-                <ul>
-                    <li>✉️ <a href="mailto:kaveh@verso.ink">kaveh@verso.ink</a></li>
-                    <li>📇 <a href="https://www.linkedin.com/in/kavehwaddell">linkedin.com/in/kavehwaddell</a></li>
-                    <!-- <li>🐦 <a href="https://x.com/kavehwaddell">x.com/kavehwaddell</a></li> -->
-                    <!-- <li>🔏 <a href="https://keybase.io/kavehwaddell">keybase.io/kavehwaddell</a></li> -->
-                    <!-- <li>💬 ask for my number to <a href="https://signal.org">Signal</a></li> -->
-                </ul>
-            </section>
-
-            <section id="code">
-                <h2>Code corner</h2>
-                <ul>
-                    <li>🚃 <a href="https://transit.kavehwaddell.com">transit trips</a></li>
-                    <li>🦉 <a href="http://kavbirdypi.narwhal-coho.ts.net/">backyard birds</a></li>
-                    <li>🏥 <a href="https://github.com/kavwad/insurance_comparison">insurance info</a></li>
-                    <li>&nbsp;</li>
-                    <li>😺 <a href="https://github.com/kavwad">github.com/kavwad</a></li>
-                </ul>
-            </section>
-        </div>
+        <section id="contact">
+            <h2>Here’s how to reach me:</h2>
+            <ul>
+                <li>✉️ <a href="mailto:kaveh@verso.ink">kaveh@verso.ink</a></li>
+                <li>📇 <a href="https://www.linkedin.com/in/kavehwaddell">linkedin.com/in/kavehwaddell</a></li>
+                <li>😺 <a href="https://github.com/kavwad">github.com/kavwad</a></li>
+                <!-- <li>🐦 <a href="https://x.com/kavehwaddell">x.com/kavehwaddell</a></li> -->
+                <!-- <li>🔏 <a href="https://keybase.io/kavehwaddell">keybase.io/kavehwaddell</a></li> -->
+                <!-- <li>💬 ask for my number to <a href="https://signal.org">Signal</a></li> -->
+            </ul>
+        </section>
     </div>
 
     <script>
