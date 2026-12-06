@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -25,46 +25,56 @@
             --highlight-dark: rgba(229, 115, 115, 0.2);
         }
 
+        /* Semantic colors. The page uses one palette; the code corner is
+           deliberately inverted, so it always gets the other one. */
+        body,
+        .dark-mode #code {
+            --bg: var(--bg-light);
+            --text: var(--text-light);
+            --text-muted: var(--text-muted-light);
+            --link: var(--link-light);
+            --link-hover: var(--link-hover-light);
+            --highlight: var(--highlight-light);
+        }
+
+        body.dark-mode,
+        #code {
+            --bg: var(--bg-dark);
+            --text: var(--text-dark);
+            --text-muted: var(--text-muted-dark);
+            --link: var(--link-dark);
+            --link-hover: var(--link-hover-dark);
+            --highlight: var(--highlight-dark);
+        }
+
         body {
-            background-color: var(--bg-light);
+            background-color: var(--bg);
             padding: 3rem;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif;
             font-size: 1.1rem;
-            color: var(--text-light);
-        }
-
-        body.dark-mode {
-            background-color: var(--bg-dark);
-            color: var(--text-dark);
+            color: var(--text);
         }
 
         #code {
+            grid-column: 3 / 4;
+            align-self: center;
             font-family: ui-monospace, Menlo, Monaco, "Cascadia Mono", monospace;
             font-size: 1rem;
             padding: 0 1rem;
-            background-color: var(--bg-dark);
-            color: var(--text-dark);
+            background-color: var(--bg);
+            color: var(--text);
         }
 
         #code a {
-            color: var(--link-dark);
+            background-image: none;
         }
 
         #code a:hover {
-            color: var(--link-hover-dark);
+            color: var(--link-hover);
         }
 
-        .dark-mode #code {
-            background-color: var(--bg-light);
-            color: var(--text-light);
-        }
-
-        .dark-mode #code a {
-            color: var(--link-light);
-        }
-
-        .dark-mode #code a:hover {
-            color: var(--link-hover-light);
+        #code ul li {
+            margin-bottom: 0.1rem;
         }
 
         h1 {
@@ -73,10 +83,14 @@
             letter-spacing: -1pt;
         }
 
-        h1 a {
+        #modeToggle {
             float: right;
-            background: none;
+            font: inherit;
             color: inherit;
+            background: none;
+            border: 0;
+            padding: 0;
+            cursor: pointer;
         }
 
         h2 {
@@ -88,56 +102,39 @@
             font-weight: 600;
             letter-spacing: 0.12em;
             text-transform: uppercase;
-            color: var(--text-muted-light);
+            color: var(--text-muted);
             margin-bottom: 1em;
             padding-bottom: 0.5em;
             border-bottom: 1px solid currentColor;
-        }
-
-        body.dark-mode h3 {
-            color: var(--text-muted-dark);
         }
 
         p {
             line-height: 1.3em;
         }
 
-        a {
-            color: var(--link-light);
+        /* Links highlight by sweeping a tinted background in from the left. */
+        a,
+        .bold-link {
+            color: var(--link);
             text-decoration: none;
-            background: linear-gradient(var(--highlight-light), var(--highlight-light));
+            background-image: linear-gradient(var(--highlight), var(--highlight));
             background-size: 0% 100%;
             background-position: 0 0;
             background-repeat: no-repeat;
             transition: background-size 0.2s ease;
         }
 
-        a:hover {
+        a:hover,
+        a:hover .bold-link {
             background-size: 100% 100%;
         }
 
-        a.dark-mode {
-            color: var(--link-dark);
-            background: linear-gradient(var(--highlight-dark), var(--highlight-dark));
-            background-size: 0% 100%;
-            background-position: 0 0;
-            background-repeat: no-repeat;
-        }
-
-        #code a {
-            background: none;
-        }
-
+        /* Card and clip links: the whole block is clickable, but only the
+           bold "read" label inside highlights. */
         a.grid-link,
         a.clip-link {
             color: inherit;
-            background: none;
-        }
-
-        a.grid-link:hover,
-        a.clip-link:hover {
-            color: inherit;
-            background: none;
+            background-image: none;
         }
 
         a.grid-link {
@@ -150,25 +147,7 @@
 
         .bold-link {
             font-weight: bold;
-            color: var(--link-light);
             white-space: nowrap;
-            background: linear-gradient(var(--highlight-light), var(--highlight-light));
-            background-size: 0% 100%;
-            background-position: 0 0;
-            background-repeat: no-repeat;
-            transition: background-size 0.2s ease;
-        }
-
-        .bold-link.dark-mode {
-            color: var(--link-dark);
-            background: linear-gradient(var(--highlight-dark), var(--highlight-dark));
-            background-size: 0% 100%;
-            background-position: 0 0;
-            background-repeat: no-repeat;
-        }
-
-        a:hover .bold-link {
-            background-size: 100% 100%;
         }
 
         ul {
@@ -193,15 +172,6 @@
 
         #top {
             max-width: calc(66.666% - 0.666rem);
-        }
-
-        #code {
-            grid-column: 3 / 4;
-            align-self: center;
-        }
-
-        #code ul li {
-            margin-bottom: 0.1rem;
         }
 
         figure {
@@ -309,17 +279,17 @@
 
 <body>
     <div class="container">
-        <h1>Hi, I'm Kaveh<a href="#" id="modeToggle"></a></h1>
+        <h1>Hi, I'm Kaveh<button type="button" id="modeToggle"></button></h1>
 
         <section id="top">
             <h2>
-                I co-founded <a href="http://verso.ink">Verso</a>, an AI studio for newsrooms and nonprofits.
+                I co-founded <a href="https://verso.ink">Verso</a>, an AI studio for newsrooms and nonprofits.
             </h2>
             <p>
                 Verso trains organizations on generative AI, consults on AI strategy, and designs and builds AI systems for reporting, production, and audience engagement.
             </p>
             <p>
-                I built Verso with <a href="http://patrickdswanson.com">Patrick Swanson</a> during my 2023–24 <a href=https://jsk.stanford.edu>John S. Knight journalism fellowship</a> and <a href=https://hai.stanford.edu>Human-Centered AI fellowship</a> at Stanford University.
+                I built Verso with <a href="http://patrickdswanson.com">Patrick Swanson</a> during my 2023–24 <a href="https://jsk.stanford.edu">John S. Knight journalism fellowship</a> and <a href="https://hai.stanford.edu">Human-Centered AI fellowship</a> at Stanford University.
             </p>
             <p>
                 Previously, I was an investigative journalist at <a href="https://lab.cr.org/">Consumer Reports' Digital Lab</a>, a staff writer at <a href="https://www.axios.com/authors/KWaddell">Axios</a> and <a href="https://www.theatlantic.com/author/kaveh-waddell/">The Atlantic</a>, and a freelance reporter in Beirut, Lebanon.
@@ -466,33 +436,23 @@
     </div>
 
     <script>
-        function toggleDarkMode(isDark) {
-            // apply dark mode based on passed parameter
-            document.body.classList.toggle('dark-mode', isDark);
-            document.getElementById('modeToggle').textContent = isDark ? '🌁' : '🌉';
+        var modeToggle = document.getElementById('modeToggle');
 
-            // toggle dark mode for links and bold-links
-            document.querySelectorAll('a, .bold-link').forEach(function (elem) {
-                elem.classList.toggle('dark-mode', isDark);
-            });
+        function toggleDarkMode(isDark) {
+            document.body.classList.toggle('dark-mode', isDark);
+            modeToggle.textContent = isDark ? '🌁' : '🌉';
+            modeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
         }
 
-        document.getElementById('modeToggle').addEventListener('click', function (event) {
-            event.preventDefault();
-            // determine current state and toggle
-            var isCurrentlyDark = document.body.classList.contains('dark-mode');
-            toggleDarkMode(!isCurrentlyDark);
+        modeToggle.addEventListener('click', function () {
+            toggleDarkMode(!document.body.classList.contains('dark-mode'));
         });
 
-        function initializeTheme() {
-            var prefersDarkMode = window.matchMedia('(prefers-color-scheme: dark)');
-            toggleDarkMode(prefersDarkMode.matches);
-
-            prefersDarkMode.addEventListener('change', function (e) {
-                toggleDarkMode(e.matches);
-            });
-        }
-        initializeTheme();
+        var prefersDarkMode = window.matchMedia('(prefers-color-scheme: dark)');
+        toggleDarkMode(prefersDarkMode.matches);
+        prefersDarkMode.addEventListener('change', function (e) {
+            toggleDarkMode(e.matches);
+        });
     </script>
 
 </body>
